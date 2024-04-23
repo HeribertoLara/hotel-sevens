@@ -4,7 +4,6 @@ import questions from "./questions";
 import "../../components/Faqs/TabsFaq.scss";
 import DropFaqs from "./DropFaqs";
 
-
 const TabsFaqs = () => {
   const [activeTabIndex, setActiveTabIndex] = useState(0);
 
@@ -32,17 +31,10 @@ const TabsFaqs = () => {
           </li>
         ))}
       </ul>
-  
- 
-        {questions[activeTabIndex].faqs.map((faq) => (
-          <DropFaqs 
-            key={faq.id} 
-            question={faq.question} 
-            answer={faq.answer} 
-            />
-          
-        ))} 
 
+      {questions[activeTabIndex].faqs.map((faq) => (
+        <DropFaqs key={faq.id} question={faq.question} answer={faq.answer} />
+      ))}
     </article>
   );
 };

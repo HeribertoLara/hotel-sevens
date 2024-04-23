@@ -1,3 +1,4 @@
+import { BannerSpecialOffer } from "../../SpecialOffersComponentsEn/BannerSpecialOffer/BannerSpecialOffer";
 
 
 export default function Page(props) {
@@ -5,7 +6,7 @@ export default function Page(props) {
 
     return (
         <>
-            hola especial offers
+            <BannerSpecialOffer/>
         </>
     )
 }
