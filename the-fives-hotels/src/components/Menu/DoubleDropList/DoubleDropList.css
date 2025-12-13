@@ -1,7 +1,7 @@
 /* Estilos base para el contenedor del menú */
 .double-drop-list {
   width: 100%; /* Ajusta el ancho según sea necesario */
-  background:transparent; /* Color de fondo */
+  background: transparent; /* Color de fondo */
   margin: 1rem 0; /* Espaciado */
 }
 
@@ -10,7 +10,27 @@
   border: none;
   text-align: left;
   width: 100%;
-  
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  position: relative;
+  padding: 0.25rem 0;
+  justify-content: space-between;
+}
+
+.double-drop-list__chevron {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid #000;
+  border-bottom: 2px solid #000;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.double-drop-list__title-button.open .double-drop-list__chevron {
+  transform: rotate(-135deg) translateY(2px);
 }
 
 .double-drop-list__title {
@@ -20,7 +40,7 @@
   color: #000; /* Color del texto */
 }
 
-/* Estilo para la lista principal de ítems */
+/* Estilo para la lista principal de items */
 .double-drop-list__items {
   list-style: none;
   margin: 0;
@@ -28,7 +48,7 @@
 }
 
 .double-drop-list__item {
-  border-top: 1px solid #e1e1e1; /* Borde superior para separar ítems */
+  border-top: 1px solid #e1e1e1; /* Borde superior para separar items */
 }
 
 .double-drop-list__item-button {
@@ -36,41 +56,41 @@
   border: none;
   text-align: left;
   width: 100%;
-  padding: 16px; /* Espaciado para cada ítem */
+  padding: 16px; /* Espaciado para cada item */
   font-size: 1em;
   color: #333; /* Color del texto */
   cursor: pointer;
-  position: relative; /* Posicionamiento relativo para los íconos absolutos */
+  position: relative; /* Posicionamiento relativo para los iconos absolutos */
 }
 
 .double-drop-list__item-button::after {
   content: '+';
   position: absolute;
   right: 16px; /* Alineado a la derecha con algo de espaciado */
-  font-size: 1.5em; /* Tamaño del ícono */
-  color: #333; /* Color del ícono */
+  font-size: 1.5em; /* Tamaño del icono */
+  color: #333; /* Color del icono */
 }
 
 .double-drop-list__item.active > .double-drop-list__item-button::after {
   content: '-';
 }
 
-/* Estilo para la lista de subítems */
+/* Estilo para la lista de subitems */
 .double-drop-list__subitems {
   display: none;
   list-style: none;
   margin: 0;
   padding: 0;
-  padding-left: 32px; /* Indentación para subítems */
-  background: #f9f9f9; /* Fondo ligeramente distinto para subítems */
+  padding-left: 32px; /* Indentación para subitems */
+  background: #f9f9f9; /* Fondo ligeramente distinto para subitems */
 }
 
 .double-drop-list__item.active > .double-drop-list__subitems {
-  display: block; /* Mostrar cuando el ítem está activo */
+  display: block; /* Mostrar cuando el item está activo */
 }
 
 .double-drop-list__subitem {
-  padding: 12px 16px; /* Espaciado para subítems */
+  padding: 12px 16px; /* Espaciado para subitems */
 }
 
 .double-drop-list__subitem-button {
@@ -78,9 +98,9 @@
   border: none;
   text-align: left;
   width: 100%;
-  padding: 8px 16px; /* Espaciado para subítems */
+  padding: 8px 16px; /* Espaciado para subitems */
   font-size: 0.9em;
-  color: #555; /* Color del texto para subítems */
+  color: #555; /* Color del texto para subitems */
   cursor: pointer;
 }
 

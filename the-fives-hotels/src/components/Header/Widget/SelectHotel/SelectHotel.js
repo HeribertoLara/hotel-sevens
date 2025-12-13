@@ -26,7 +26,7 @@ export default function SelectHotelComponent({
       <div className="widget__select--container">
         <figure>
           <Image
-            src="assets/ubicacion.svg"
+            src="/assets/ubicacion.svg"
             width={20}
             height={20}
             alt="close-icon"

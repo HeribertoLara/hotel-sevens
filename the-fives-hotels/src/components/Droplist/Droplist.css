@@ -1,15 +1,14 @@
 /* Bloque */
 .drop-list {
-    display: grid;
-    place-items: center;
+    display: block;
     position: relative;
     font-family: 'Arial', sans-serif;
-    height: 2.5rem;
-    margin: 1rem 0;
+    margin: 0.75rem 0;
+    width: 100%;
   }
   
   /* Elemento -- button */
-  .drop-list__button {
+.drop-list__button {
     background-color: transparent;
     color: var(--dark-color);
     border: none;
@@ -19,32 +18,54 @@
     font-weight: var(--bold);
     font-size: 1.2rem;
     transition: all 0.1s ease-in-out;
-  }
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
 
-  .drop-list__button:hover {
+.drop-list__button:hover {
     border-bottom: 2px solid var(--dark-color);
     scale: 1.01;
   }
+
+.drop-list__chevron {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+}
+
+.drop-list__button.open .drop-list__chevron {
+    transform: rotate(-135deg) translateY(2px);
+}
   
   /* Elemento -- options */
-  .drop-list__options {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    z-index: 1000;
-    margin: 0;
+.drop-list__options {
+    position: static;
+    margin: 0.25rem 0 0;
     padding: 0;
-    background-color: #f9f9f9;
+    background-color: #fff;
     list-style: none;
-  }
-  
+    border: 1px solid #e1e1e1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    width: 100%;
+ }
+ 
   /* Elemento -- option */
   .drop-list__option {
-    padding: 12px 16px;
+    padding: 14px 16px;
     color: rgb(14, 13, 13);
     text-decoration: none;
     display: block;
+    border-top: 1px solid #e1e1e1;
+  }
+  .drop-list__option:first-child {
+    border-top: none;
   }
   
   /* Modificador -- option:hover */

@@ -37,8 +37,12 @@ export default function DoubleDropList(props) {
 
     return (
         <article className="double-drop-list">
-            <button onClick={toggleListVisibility} className="double-drop-list__title-button">
+            <button
+                onClick={toggleListVisibility}
+                className={`double-drop-list__title-button ${isListVisible ? "open" : ""}`}
+            >
                 <h2 className="double-drop-list__title">{title}</h2>
+                <span className="double-drop-list__chevron" aria-hidden="true" />
             </button>
             {isListVisible && (
                 <ul className="double-drop-list__items">

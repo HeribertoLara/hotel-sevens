@@ -7,13 +7,16 @@
     height: 5rem;
     width: 95%;
     box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2); 
-    z-index: 1000;
+    z-index: 100100;
 }
 
 .header__white{
-    background-color: var(--white-0);
+    background-color: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     color: var(--black-2);
-    transition: background-color 0.5s ease, color 0.5s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    transition: background-color 0.5s ease, color 0.5s ease, backdrop-filter 0.5s ease, border-color 0.5s ease;
 }
 .header__dark{
     background-color: rgba(50, 50, 50, 0.5);
@@ -78,12 +81,15 @@
     display: grid;
     justify-items: center; 
     align-items: center; 
-    margin: -3rem -1rem ;
+    margin: 0;
+    padding: 0;
 }
 .header__logo img{
-    margin: -2rem 0;
-    object-fit: contain; 
-    clip-path: inset(0 0 2rem 0);
+    margin: 0;
+    object-fit: contain;
+    max-height: 4.5rem;
+    width: auto;
+    clip-path: none;
 }
 
 .header__phone{

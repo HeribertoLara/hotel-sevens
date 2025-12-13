@@ -39,13 +39,13 @@ const MobileWidget = () => {
   const [withFly, setWithFly] = useState(false);
 
   useEffect(() => {
-    const newMax =withFly? reservHotelOptions.value === "the-fives-downtown-hotel-and-residences" ? 2 : 8
-    :hotelOptions.value === "fivesdowntown" ? 2 : 8;
+    const newMax =withFly? reservHotelOptions.value === "the-sevens-downtown-hotel-and-residences" ? 2 : 8
+    :hotelOptions.value === "sevensdowntown" ? 2 : 8;
     setMaxNumberChilds(newMax);
     withFly
       ? setUrlBase("https://www.reservhotel.com")
       : setUrlBase(
-          "https://booking.thefiveshotels.com/en/bookcore/availability"
+          "https://booking.thesevenshotels.com/en/bookcore/availability"
         );
   }, [hotel, withFly]);
 
@@ -193,7 +193,7 @@ const MobileWidget = () => {
       },
     ):setHotel(
       {
-        value: "fivesbeach,fivesdowntown,fivesmorelos,fivesresidence,tbbtf",
+        value: "sevensbeach,sevensdowntown,sevensmorelos,sevensresidence,tbbtf",
         label: "ALL HOTELS",
       },
     )

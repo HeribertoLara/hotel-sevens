@@ -17,7 +17,7 @@ export default function Guests({
 }) {
   const [openModal, setOpenModal] = useState(false);
   useEffect(()=>{
-    const targetLabel = "THE FIVES BEACHFRONT BY THE FIVES";
+    const targetLabel = "THE SEVENS BEACHFRONT BY THE SEVENS";
     if (hotelLabel == targetLabel){
       setChildAges([])
       setNumberChilds(0)
@@ -61,7 +61,7 @@ export default function Guests({
             className="modal-guest__adults"
           />
           {
-          hotelLabel !== "THE FIVES BEACHFRONT BY THE FIVES" &&
+          hotelLabel !== "THE SEVENS BEACHFRONT BY THE SEVENS" &&
          <Childs
             childAges={childAges}
             setChildAges={setChildAges}

@@ -9,20 +9,20 @@ export default function Footer() {
         <article className={styles.phone}>
           <ul>
             <li>
-              <a href="tel:+18005921246">USA & CAN: 1 (800) 592-1246</a>
+              <a href="tel:+15550000000">USA & CAN: +1 555-000-0000</a>
             </li>
             <li>
-              <a href="tel:8006818041">MEX: 800-681-8041</a>
+              <a href="tel:+525555555555">MEX: +52 55 5555 5555</a>
             </li>
             <li>
-              <a href="tel:+34518899218">Spain Toll Free: 34 518 89 9218</a>
+              <a href="tel:+34900000000">Spain Toll Free: +34 900 000 000</a>
             </li>
             <li>
-              <a href="tel:08002003507">Brazil Toll Free: 0800 200 3507</a>
+              <a href="tel:+551155555555">Brazil Toll Free: +55 11 5555 5555</a>
             </li>
             <li>
-              <a href="tel:+529849800541">
-                Rest Of The World: +52 984 980 0541
+              <a href="tel:+525555555556">
+                Rest Of The World: +52 55 5555 5556
               </a>
             </li>
           </ul>
@@ -33,9 +33,9 @@ export default function Footer() {
           </address>
           <a
             className={styles.mail}
-            href="mailto:reservationsinfo@thefiveshotels.com"
+            href="mailto:reservationsinfo@thesevenshotels.com"
           >
-            reservationsinfo@thefiveshotels.com
+            reservationsinfo@thesevenshotels.com
           </a>
         </article>
         <article className={styles.additionalInfoSection}>
@@ -76,7 +76,7 @@ export default function Footer() {
       </section>
       {/* contact */}
       <section className={styles.stayConnected}>
-        <h4>STAY CONNECTED WITH THE FIVES HOTELS</h4>
+        <h4>STAY CONNECTED WITH THE S HOTELS</h4>
         <div>
           <p>
             SUBSCRIBE AND STAY UP TO DATE WITH ALL OUR PROMOTIONS AND BENEFITS

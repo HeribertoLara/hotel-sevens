@@ -1,0 +1,192 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  color: #0f172a;
+}
+
+.hero {
+  position: relative;
+  min-height: 420px;
+  display: grid;
+  align-content: flex-end;
+  padding: 2rem 2.5rem 3rem;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  gap: 1rem;
+}
+
+.heroTop {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.backLink:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateX(-2px);
+}
+
+.heroContent {
+  display: grid;
+  gap: 0.35rem;
+  max-width: 760px;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.location {
+  font-weight: 600;
+  margin: 0;
+}
+
+.description {
+  margin: 0.5rem 0 0;
+  line-height: 1.6;
+}
+
+.gallery,
+.amenities,
+.rooms {
+  padding: 2.75rem 2.5rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.sectionHeader {
+  display: grid;
+  gap: 0.35rem;
+  max-width: 720px;
+}
+
+.subhead {
+  margin: 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.galleryGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.galleryCard {
+  position: relative;
+  padding-top: 65%;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #0f172a;
+}
+
+.galleryImage {
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.galleryCard:hover .galleryImage {
+  transform: scale(1.03);
+}
+
+.amenitiesGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.amenityCard {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.65rem 0.85rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.amenityCard h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.amenityCard p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.amenityIcon {
+  grid-row: span 2;
+}
+
+.roomGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.roomCard {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1.2rem;
+  display: grid;
+  gap: 0.5rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.roomCard h3 {
+  margin: 0;
+}
+
+.roomDescription {
+  margin: 0;
+  color: #475569;
+}
+
+.perks {
+  margin: 0;
+  padding-left: 1rem;
+  color: #0f172a;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.faqs {
+  padding: 2.75rem 2.5rem 3.5rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 1.5rem 1.25rem 2.5rem;
+  }
+
+  .gallery,
+  .amenities,
+  .rooms,
+  .faqs {
+    padding: 2rem 1.25rem;
+  }
+
+  .backLink {
+    padding: 0.25rem 0.55rem;
+  }
+}

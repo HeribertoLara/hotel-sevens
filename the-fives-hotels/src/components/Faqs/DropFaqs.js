@@ -13,29 +13,25 @@ const DropFaqs = ({ question, answer }) => {
   return (
     <article className={style.dropFaq}>
       <button 
-      className={style.dropQuestion} 
-      onClick={toggleDropdown}
+        className={style.dropQuestion} 
+        onClick={toggleDropdown}
+        aria-expanded={isDropdownOpen}
       >
-       <aside>
-            {question}
+        <aside>
+          {question}
         </aside> 
-        <figure>
-            <Image
-                src={isDropdownOpen?
-                      "/assets/menos.svg": "/assets/plus-icon.svg" 
-                }
-                width={20}
-                height={20}
-                alt="more"
-            ></Image>
+        <figure className={isDropdownOpen ? style.iconOpen : ""}>
+          <Image
+            src={isDropdownOpen ? "/assets/menos.svg" : "/assets/plus-icon.svg"}
+            width={20}
+            height={20}
+            alt="more"
+          />
         </figure>
-        
       </button>
-      {isDropdownOpen && (
-        <div className={style.dropAnswer}>
-          <p>{answer}</p>
-        </div>
-      )}
+      <div className={`${style.dropAnswer} ${isDropdownOpen ? style.open : style.closed}`}>
+        <p>{answer}</p>
+      </div>
     </article>
   );
 };

@@ -7,31 +7,31 @@ import "./Menu.scss";
 
 export default function Menu({ setIsOpen, isOpen }) {
   const menu = {
-    title: "DESTINATIONS AND RESORTS",
+    title: "RESORTS",
     items: [
       {
-        name: "THE FIVES BEACH HOTEL & RESIDENCES",
-        url: "#",
+        name: "THE SEVENS BEACH HOTEL & RESIDENCES",
+        url: "/resorts/the-sevens-beach-hotel-residences",
       },
       {
-        name: "THE FIVES DOWNTOWN HOTEL & RESIDENCES",
-        url: "#",
+        name: "THE SEVENS DOWNTOWN HOTEL & RESIDENCES",
+        url: "/resorts/the-sevens-downtown-hotel-residences",
       },
       {
-        name: "THE FIVES OCEANFRONT PUERTO MORELOS",
-        url: "#",
+        name: "THE SEVENS OCEANFRONT PUERTO MORELOS",
+        url: "/resorts/the-sevens-oceanfront-puerto-morelos",
       },
       {
-        name: "THE BEACHFRONT BY THE FIVES HOTELS",
-        url: "#",
+        name: "THE BEACHFRONT BY THE SEVENS HOTELS",
+        url: "/resorts/the-beachfront-by-the-sevens-hotels",
       },
       {
-        name: "THE BEACHFRONT BY THE FIVES HOTE",
-        url: "#",
+        name: "THE BEACHFRONT BY THE SEVENS HOTE",
+        url: "/resorts/the-beachfront-by-the-sevens-hote",
       },
       {
         name: "DESTINATIONS",
-        url: "#",
+        url: "/resorts/destinations",
       },
     ],
   };
@@ -40,7 +40,7 @@ export default function Menu({ setIsOpen, isOpen }) {
     title: "RESTAURANTS",
     items: [
       {
-        name: "THE FIVES BEACH HOTEL & RESIDENCES",
+        name: "THE SEVENS BEACH HOTEL & RESIDENCES",
 
         restaurants: [
           {
@@ -126,7 +126,7 @@ export default function Menu({ setIsOpen, isOpen }) {
         ],
       },
       {
-        name: "THE FIVES DOWNTOWN",
+        name: "THE SEVENS DOWNTOWN",
 
         restaurants: [
           {
@@ -140,7 +140,7 @@ export default function Menu({ setIsOpen, isOpen }) {
             description: "Italian Cuisine",
           },
           {
-            name: "FIVES ROOFTOP",
+            name: "SEVENS ROOFTOP",
             url: "#",
             description: "Rooftop Restaurant",
           },
@@ -152,7 +152,7 @@ export default function Menu({ setIsOpen, isOpen }) {
         ],
       },
       {
-        name: "THE FIVES OCEANFRONT",
+        name: "THE SEVENS OCEANFRONT",
         restaurants: [
           {
             name: "MANGLAR LOBBY BAR",
@@ -184,20 +184,6 @@ export default function Menu({ setIsOpen, isOpen }) {
     ],
   };
 
-  const PreCheckin = {
-    title: "PRE-CHECK-IN",
-    items: [
-      {
-        name: "THE FIVES BEACH",
-        url: "#",
-      },
-      {
-        name: "THE FIVES OCEANFRONT",
-        url: "#",
-      },
-    ],
-  };
-
   return (
     <section className="menu">
       <div className="menu__left-side">
@@ -215,9 +201,6 @@ export default function Menu({ setIsOpen, isOpen }) {
             <a href="/" >
               <b>EN</b>
             </a>
-            <Link href="/es">
-              <b>ES</b>
-            </Link>
         </section>
         <Droplist
           className="menu__droplist"
@@ -233,56 +216,39 @@ export default function Menu({ setIsOpen, isOpen }) {
           />
           <p>SPECIAL OFFERS</p>
         </Link>
-        <Droplist
-          className="menu__droplist"
-          name={PreCheckin.title}
-          options={PreCheckin.items}
-        />
+        <Link className="menu__special-offers menu__special-offers--plain" href="/pre-checkin">
+          <p>PRE-CHECK-IN</p>
+        </Link>
         <DoubleDropList
           key={restaurants.items.name}
           title={restaurants.title}
           items={restaurants.items}
         />
         <article className="menu__anclas">
-          <Link className="menu__anchor" href="#">
-            SPA BY THE FIVES
+          <Link className="menu__anchor" href="/spa">
+            SPA BY THE SEVENS
           </Link>
-          <Link className="menu__anchor" href="#">
+          <Link className="menu__anchor" href="/weddings">
             WEDDINGS
           </Link>
-          <Link className="menu__anchor" href="#">
-            TOURS
-          </Link>
-          <Link className="menu__anchor" href="#">
-            MEETINGS & EVENTS
-          </Link>
-        </article>
-      </div>
+      <Link className="menu__anchor" href="/tours">
+        TOURS
+      </Link>
+    </article>
+  </div>
       <div className="menu__rigth-side">
         <article className="menu__header">
           <Image
             src="/assets/logo.svg"
-            alt="The Fives Hotels logo"
+            alt="The SEVENS Hotels logo"
             width={170}
             height={110}
+            className="menu__logo-white"
           />
-          <section className="header__phone ">
-            <a href="tel:+11234567890">
-              <p className="color__white">USA & CAN:</p>
-              <b className="color__white">+1 123-456-7890</b>
-            </a>
-            <a href="tel:+521234567890">
-              <p className="color__white">Mexico:</p>
-              <b className="color__white"> +52 123-456-7890</b>
-            </a>
-          </section>
           <section className="header__language ">
             <Link href="/" className="border__white">
               <b className="color__white">EN</b>
             </Link>
-            <a href="/es">
-              <b className="color__white">ES</b>
-            </a>
           </section>
           <section className="header__help">
             <button className={"border__white"}>
@@ -298,18 +264,13 @@ export default function Menu({ setIsOpen, isOpen }) {
         <section className="menu__body">
           <ul className="menu__sections">
             <li className="menu__section">
-              <Link className="menu__section-link" href="#">
+              <Link className="menu__section-link" href="/blog">
                 BLOG
               </Link>
             </li>
             <li className="menu__section">
-              <Link className="menu__section-link" href="#">
+              <Link className="menu__section-link" href="/gallery">
                 GALLERY
-              </Link>
-            </li>
-            <li className="menu__section">
-              <Link className="menu__section-link" href="#">
-                SENSE OF JOY
               </Link>
             </li>
           </ul>
@@ -318,25 +279,25 @@ export default function Menu({ setIsOpen, isOpen }) {
               CONTACT US
             </h3>
             
-            <a className=" menu__contact-phone" href="tel:+11234567890">
+            <a className=" menu__contact-phone" href="tel:+15550000000">
               <p className="color__white">USA & CAN:</p>
-              <b className="color__white">+1 123-456-7890</b>
+              <b className="color__white">+1 555-000-0000</b>
             </a>
-            <a className="menu__contact-phone " href="tel:+521234567890">
+            <a className="menu__contact-phone " href="tel:+525555555555">
               <p className="color__white">MEX:</p>
-              <b className="color__white"> +52 123-456-7890</b>
+              <b className="color__white"> +52 55 5555 5555</b>
             </a>
-            <a className="menu__contact-phone " href="tel:+521234567890">
+            <a className="menu__contact-phone " href="tel:+34900000000">
               <p className="color__white">SPAIN TOOL FREE:</p>
-              <b className="color__white"> +52 123-456-7890</b>
+              <b className="color__white"> +34 900 000 000</b>
             </a>
-            <a className="menu__contact-phone " href="tel:+521234567890">
+            <a className="menu__contact-phone " href="tel:+551155555555">
               <p className="color__white">BRAZIL TOOL FREE</p>
-              <b className="color__white"> +52 123-456-7890</b>
+              <b className="color__white"> +55 11 5555 5555</b>
             </a>
-            <a className="menu__contact-phone " href="tel:+521234567890">
+            <a className="menu__contact-phone " href="tel:+525555555556">
               <p className="color__white">REST OF THE WORLD</p>
-              <b className="color__white"> +52 123-456-7890</b>
+              <b className="color__white"> +52 55 5555 5556</b>
             </a>
             <address className="menu__contact-address">
             ACCESO XCALACOCO S/N. FRACC. EL LIMONAR 1, PLAYA DEL CARMEN, QUINTANA ROO, C.P. 77710
@@ -344,9 +305,9 @@ export default function Menu({ setIsOpen, isOpen }) {
             </address>
 
             <a 
-              className="menu__contact-email" href="reservationsinfo@thefiveshotels.com">
+              className="menu__contact-email" href="reservationsinfo@thesevenshotels.com">
              
-              <b className="color__white"> reservationsinfo@thefiveshotels.com</b>
+              <b className="color__white"> reservationsinfo@thesevenshotels.com</b>
             </a>
             
           </article>

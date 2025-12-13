@@ -61,17 +61,22 @@ export default function Sense(){
         setIconSense(newIcon);
     }
   
-    return (
-      <section 
-        style={{ 
+  return (
+    <section 
+      key={background}
+      style={{ 
          
          
-          backgroundImage: `url(${background})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          }}
-        className={style.senseContainer}
-        >
+        backgroundImage: `url(${background})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        }}
+      className={`${style.senseContainer} ${style.fadeIn}`}
+      >
+        <header className={style.senseHeader}>
+          <p className={style.senseKicker}>Sensorial experiences</p>
+          <h2 className={style.senseTitle}>Feel The Sevens with every sense</h2>
+        </header>
             {
                 senseImage.map(sense=>(
                     <article key={sense.id} className={style.senseArticle}>

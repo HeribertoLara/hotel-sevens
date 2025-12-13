@@ -8,9 +8,9 @@ export default function DescriptionMobileEn() {
     return (
         <section className="description-mobile">
             <h3 className="description-mobile__title">
-                LIVE YOUR DREAM VACATION AT THE FIVES HOTELS & RESIDENCES</h3>
+                LIVE YOUR DREAM VACATION AT THE sevens HOTELS & RESIDENCES</h3>
             <p className="description-mobile__text">
-                Discover the allure of the Mexican Caribbean and be amazed by the beautiful beaches, impressive coral reefs, delicious cuisine, and exciting experiences that The Fives has for you.
+                Discover the allure of the Mexican Caribbean and be amazed by the beautiful beaches, impressive coral reefs, delicious cuisine, and exciting experiences that The sevens has for you.
             </p>
             <figure 
                 style={{ 

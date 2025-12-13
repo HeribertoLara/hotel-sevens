@@ -1,25 +1,10 @@
-"use client";
-
-import { useState } from "react";
-import Header from "../../../components/Header/Header";
-import Menu from "../../../components/Menu/Menu";
+import Navigation from "../../../components/Navigation/Navigation";
 import styles from "../precheckin.module.css";
 
-export const metadata = {
-  title: "Pre-Check-In | The Sevens Oceanfront Puerto Morelos",
-  description: "Página de muestra para el pre-check-in de The Sevens Oceanfront Puerto Morelos.",
-};
-
 export default function OceanfrontPreCheckinPage() {
-  const [isOpen, setIsOpen] = useState(false);
-
   return (
     <>
-      {!isOpen ? (
-        <Header isOpen={isOpen} setIsOpen={setIsOpen} />
-      ) : (
-        <Menu isOpen={isOpen} setIsOpen={setIsOpen} />
-      )}
+      <Navigation />
 
       <main className={styles.page}>
         <section
@@ -32,61 +17,51 @@ export default function OceanfrontPreCheckinPage() {
           <div className={styles.heroContent}>
             <span className={styles.badge}>Pre-check-in</span>
             <h1 className={styles.title}>The Sevens Oceanfront Puerto Morelos</h1>
-            <p className={styles.subtitle}>
-              Deja tus datos para que tu llegada sea rápida y sin filas.
-            </p>
+            <p className={styles.subtitle}>Leave your details to enjoy a quick, line-free arrival.</p>
           </div>
         </section>
 
         <section className={styles.card}>
-          <h2>Datos del huésped</h2>
+          <h2>Guest information</h2>
           <p>
-            Ingresa la información básica para adelantar tu registro. Esta pantalla es solo
-            de demostración; no enviaremos la información a ningún sistema.
+            Enter the basic information to start your check-in. This screen is for demonstration only; we won&apos;t send
+            data to any system.
           </p>
 
           <form className={styles.form}>
             <div className={styles.field}>
-              <label htmlFor="nombre-ocean">Nombre completo</label>
-              <input
-                id="nombre-ocean"
-                name="nombre"
-                type="text"
-                placeholder="Ej. Juan Ramírez"
-                autoComplete="name"
-              />
+              <label htmlFor="nombre-ocean">Full name</label>
+              <input id="nombre-ocean" name="name" type="text" placeholder="e.g. John Smith" autoComplete="name" />
             </div>
 
             <div className={styles.field}>
-              <label htmlFor="email-ocean">Correo electrónico</label>
+              <label htmlFor="email-ocean">Email</label>
               <input
                 id="email-ocean"
                 name="email"
                 type="email"
-                placeholder="tu.email@ejemplo.com"
+                placeholder="your.email@example.com"
                 autoComplete="email"
               />
             </div>
 
             <div className={styles.field}>
-              <label htmlFor="reserva-ocean">Número de reserva</label>
+              <label htmlFor="reserva-ocean">Reservation number</label>
               <input
                 id="reserva-ocean"
-                name="reserva"
+                name="reservation"
                 type="text"
-                placeholder="Ej. #TFH-654321"
+                placeholder="e.g. #TFH-654321"
                 autoComplete="off"
               />
             </div>
 
             <button type="button" className={styles.cta}>
-              Enviar solicitud
+              Submit request
             </button>
           </form>
 
-          <div className={styles.note}>
-            Esta es una página de prueba para mostrar el flujo de pre-check-in.
-          </div>
+          <div className={styles.note}>This is a demo page to illustrate the pre-check-in flow.</div>
         </section>
       </main>
     </>

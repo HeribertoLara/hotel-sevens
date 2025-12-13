@@ -7,6 +7,9 @@
     margin-top: 2rem;
     width: 100vw;
     height: 25rem;
+    position: relative;
+    animation: fadeIn 0.35s ease;
+    will-change: opacity, transform;
     @media (max-width: 768px) {
      display:none;
     }
@@ -45,4 +48,43 @@
     grid-column: 2/4;
     color: var(--white-0);
 
+  }
+  .senseHeader {
+    position: absolute;
+    top: 1.5rem;
+    left: 2rem;
+    display: grid;
+    gap: 0.35rem;
+    text-align: left;
+    color: var(--white-0);
+  }
+
+  .senseKicker {
+    margin: 0;
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .senseTitle {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    max-width: 18rem;
+    line-height: 1.25;
+  }
+
+  .fadeIn {
+    animation: fadeIn 0.35s ease;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.99);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
   }

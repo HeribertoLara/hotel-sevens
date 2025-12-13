@@ -7,7 +7,7 @@ const questions = [
         
         {
           id: 2, 
-          question: 'Why is it better to book directly at The Fives Hotel & Residences?',
+          question: 'Why is it better to book directly at The sevens Hotel & Residences?',
           answer: 'Booking directly with us ensures you receive the best rates and a personal touch in your reservation process.'
         },
         {
@@ -22,7 +22,7 @@ const questions = [
         },
         {
           id: 5,
-          question: 'What types of plans do we offer at The Fives Hotel & Residences?',
+          question: 'What types of plans do we offer at The sevens Hotel & Residences?',
           answer: 'We offer a variety of plans, including all-inclusive and room-only options, to best suit your needs.'
         },
         {
@@ -32,13 +32,13 @@ const questions = [
         },
         {
           id: 7,
-          question: 'Do you offer day-passes at The Fives Hotel & Residences?',
+          question: 'Do you offer day-passes at The sevens Hotel & Residences?',
           answer: 'Yes, we offer day-passes that provide access to our facilities and amenities. Contact us for rates and availability.'
         },
         {
           id: 8,
-          question: 'What is the difference between The Fives Residences and The Fives Beach Hotel & Residences?',
-          answer: 'The Fives Residences offer private, residential-style accommodations, while The Fives Beach Hotel provides a traditional hotel experience with additional amenities.'
+          question: 'What is the difference between The sevens Residences and The sevens Beach Hotel & Residences?',
+          answer: 'The sevens Residences offer private, residential-style accommodations, while The sevens Beach Hotel provides a traditional hotel experience with additional amenities.'
         }
     
       ]

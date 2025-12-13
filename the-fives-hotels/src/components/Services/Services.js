@@ -42,7 +42,7 @@ export default function Services() {
     <section className={style.services}>
       <TitleSection titleBit="EXPERIENCES" title="AND SERVICES" /> 
       <p className={style.servicesPhrase}>
-        Life is meant to be enjoyed. Enjoy it at The Fives
+        Life is meant to be enjoyed. Enjoy it at The sevens Hotels with our wide
     </p>
       {renderGallery()}
     </section>

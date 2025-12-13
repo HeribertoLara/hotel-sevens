@@ -22,7 +22,7 @@ const Header = ({ isOpen, setIsOpen }) => {
 
   useEffect(() => {
     setIsClient(true);
-    /* detect when the user use scroll down */
+    // Detect when the user scrolls to toggle header style
     const onScroll = () => {
       const scrollCheck = window.scrollY > 0;
       setScroll(scrollCheck);
@@ -32,7 +32,7 @@ const Header = ({ isOpen, setIsOpen }) => {
     return () => {
       document.removeEventListener("scroll", onScroll);
     };
-  }, [scroll, setScroll]);
+  }, []);
 
   return (
     <section>
@@ -63,22 +63,22 @@ const Header = ({ isOpen, setIsOpen }) => {
           <section className="header__logo">
             <Link href="/">
               <Image
-                className={scroll ? "fill__white" : ""}
+                className={!scroll ? "fill__white" : ""}
                 src="/assets/logo.svg"
-                alt="The Fives Hotels logo"
+                alt="The sevens Hotels logo"
                 width={135}
                 height={110}
               />
             </Link>
           </section>
           <section className="header__phone ">
-            <a href="tel:+11234567890">
+            <a href="tel:+15550000000">
               <p className={scroll ? "" : "color__white"}>USA & CAN:</p>
-              <b className={scroll ? "" : "color__white"}>+1 123-456-7890</b>
+              <b className={scroll ? "" : "color__white"}>+1 555-000-0000</b>
             </a>
-            <a href="tel:+521234567890">
+            <a href="tel:+525555555555">
               <p className={scroll ? "" : "color__white"}>Mexico:</p>
-              <b className={scroll ? "" : "color__white"}> +52 123-456-7890</b>
+              <b className={scroll ? "" : "color__white"}> +52 55 5555 5555</b>
             </a>
           </section>
           <section className="header__language ">
@@ -87,9 +87,6 @@ const Header = ({ isOpen, setIsOpen }) => {
               className={scroll ? "border__black" : "border__white"}
             >
               <b className={scroll ? "" : "color__white"}>EN</b>
-            </Link>
-            <Link href="/es">
-              <b className={scroll ? "" : "color__white"}>ES</b>
             </Link>
           </section>
           <section className="header__help">

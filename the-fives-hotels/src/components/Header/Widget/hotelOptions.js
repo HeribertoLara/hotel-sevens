@@ -1,29 +1,29 @@
 
 const hotelOptions = [
       {
-        value: "fivesbeach,fivesdowntown,fivesmorelos,fivesresidence,tbbtf",
+        value: "sevensbeach,sevensdowntown,sevensmorelos,sevensresidence,tbbtf",
         label: "ALL HOTELS",
       },
       {
-        value: "fivesbeach",
-        label: "THE FIVES BEACH HOTELS",
+        value: "sevensbeach",
+        label: "THE sevens BEACH HOTELS",
       },
       {
-        value: "fivesdowntown",
-        label: "THE FIVES DOWNTOWN",
+        value: "sevensdowntown",
+        label: "THE sevens DOWNTOWN",
       },
       {
-        value: "fivesmorelos",
-        label: "THE FIVES OCEANFRONT",
+        value: "sevensmorelos",
+        label: "THE sevens OCEANFRONT",
       }, 
       
       {
-        value: "fivesresidence",
-        label: "THE FIVES RESIDENCES",
+        value: "sevensresidence",
+        label: "THE sevens RESIDENCES",
       },
       {
         value: "tbbtf",
-        label: "THE FIVES BEACHFRONT BY THE FIVES",
+        label: "THE sevens BEACHFRONT BY THE sevens",
       }
     ];
     export default hotelOptions 
